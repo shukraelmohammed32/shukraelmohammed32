@@ -106,22 +106,22 @@ I build production-ready digital products that balance usability, performance, a
 
 ## GitHub Insights
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=shukraelmohammed32&show_icons=true&rank_icon=github&include_all_commits=true&theme=gruvbox&cache_seconds=1800" alt="GitHub stats with stars" />
 </p>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shukraelmohammed32&theme=gruvbox" alt="GitHub profile summary" width="100%" />
-</p>
+</p> -->
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shukraelmohammed32&theme=gruvbox" alt="Repositories per language" height="200" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shukraelmohammed32&theme=gruvbox" alt="Most commit language" height="200" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=shukraelmohammed32&theme=gruvbox&hide_border=true" alt="GitHub streak" />
-</p>
+</p> -->
 
 ---
 
